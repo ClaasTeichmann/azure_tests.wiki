@@ -6,7 +6,7 @@
 
 PALM hängt wenn man mehrere Prozessoren nutzt.
 
-### Lösung
+### Lösung (funktioniert nicht)
 
 [Quelle](https://palm.muk.uni-hannover.de/trac/ticket/1380#no1)
 Für das _hostfile_ _auto_ einfügen (warum auch immer).
